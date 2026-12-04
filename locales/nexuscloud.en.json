@@ -41,7 +41,7 @@
   "stack": "Technical stack",
   "stackCopy": "Salesforce B2B Commerce, Sales Cloud, Service Cloud, and Experience Cloud. The portals use LWR and Aura-based Partner Central, with LWC, Apex, and Flow.",
   "security": "Data access and protection",
-  "securityCopy": "Case tracking requires an individual code. The NPS score can be viewed on the case. Submitting feedback requires a link sent by email to an approved test recipient.",
+  "securityCopy": "Case tracking requires an individual code. The NPS score can be viewed on the case. To submit feedback, visitors use the link emailed after the case is closed. In the public demo, surveys are sent only to email addresses registered for testing.",
   "patterns": "Design patterns",
   "patternsCopy": "The implementation separates presentation, business rules, and data access, with shared services across modules.",
   "footerRole": "Salesforce Developer",
