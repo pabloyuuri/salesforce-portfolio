@@ -37,7 +37,7 @@
   "process": "Business processes",
   "processCopy": "A purchase creates an order, and a support request opens a case. In the sales demo, visitors can approve a partner application or advance from a quote to a contract.",
   "stack": "Technical stack",
-  "stackCopy": "Commerce Cloud on Core, Sales Cloud, Service Cloud, and Experience Cloud. The portals use LWR and Aura-based Partner Central, with LWC, Apex, and Flow.",
+  "stackCopy": "Salesforce B2B Commerce, Sales Cloud, Service Cloud, and Experience Cloud. The portals use LWR and Aura-based Partner Central, with LWC, Apex, and Flow.",
   "security": "Security approach",
   "securityCopy": "Case tracking uses an individual code. Submitting service feedback requires an emailed link, and checkout runs in a test environment.",
   "patterns": "Design patterns",
