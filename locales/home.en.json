@@ -49,7 +49,7 @@
   "skill6": "Artificial intelligence",
   "certificationsTitle": "Certifications",
   "projectsTitle": "Personal projects",
-  "inDevelopment": "In development",
+  "projectStatus": "Developed",
   "nexusSubtitle": "Unified Salesforce Ecosystem",
   "projectCopy": "A multi-cloud architecture for a fictional electronics retailer. A digital storefront connects sales, customer support and partner workflows in one Salesforce org.",
   "details": "Explore NexusCloud",

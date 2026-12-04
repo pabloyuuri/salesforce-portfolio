@@ -8,7 +8,7 @@ The portfolio includes a public Portuguese résumé derived from the supplied do
 
 ## NexusCloud
 
-NexusCloud is in development. The four application cards, architecture, model, flows and roadmap represent the proposed design. Demo destinations and the public source repository URL are pending. The actual Salesforce implementation belongs in a separate repository.
+NexusCloud has been developed. The portfolio describes the four implemented applications and their public demonstration flows. The Salesforce implementation belongs in a separate repository. Demo links and the source link are configured independently in the portfolio.
 
 ## Publication
 

@@ -17,7 +17,7 @@ Open [the homepage](http://127.0.0.1:8000/) or [NexusCloud](http://127.0.0.1:800
 | Location | Responsibility |
 | --- | --- |
 | `index.html` | Professional profile, experience, skills, certifications, personal projects and contact |
-| `projects/nexuscloud/index.html` | Proposed architecture, four modules, data model, workflows, security and roadmap |
+| `projects/nexuscloud/index.html` | Implemented architecture, four applications, data model, workflows and security |
 | `css/variables.css` and `css/site.css` | Color tokens, shared layout, components and responsive rules |
 | `js/` | Theme preferences, navigation, translations and optional project links |
 | `locales/` | English dictionaries keyed by page |
@@ -38,4 +38,4 @@ The HTML holds the Portuguese content for indexing and access without JavaScript
 
 Use the root of `main` as the GitHub Pages publishing source after approval. All application resources use relative paths. See the [deployment guide](docs/DEPLOYMENT_GUIDE.md), [manual actions](docs/MANUAL_ACTIONS.md) and [project status](docs/PROJECT_STATUS.md).
 
-The public résumé is available in Brazilian Portuguese. The English selector translates the website. NexusCloud describes a proposed Salesforce implementation and its demo links stay hidden until verified URLs are configured.
+The public résumé is available in Brazilian Portuguese. The English selector translates the website. NexusCloud documents the implemented Salesforce project and its demo links stay hidden until verified URLs are configured.
