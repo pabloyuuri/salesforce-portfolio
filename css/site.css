@@ -79,13 +79,11 @@ h1 { font-size: clamp(3.1rem, 8vw, 7rem); letter-spacing: -.075em; }
 .diagram { margin-top: 1.5rem; }
 .diagram figcaption { color: var(--secondary); font-weight: 650; margin-bottom: .8rem; }
 .diagram-source { padding: .7rem 1rem; color: var(--accent); background: var(--surface-raised); border: 1px solid var(--border); border-radius: .5rem; font-weight: 700; }
-.flow-list, .roadmap { margin: 0; }
+.flow-list { margin: 0; }
 .flow-list { padding: .55rem 0 0; list-style: none; }
 .flow-list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(1rem, .25fr) minmax(0, 1fr); gap: .6rem; align-items: center; padding: .72rem; border-bottom: 1px solid var(--border); }
 .flow-list li:last-child { border-bottom: 0; }
 .connector { border-top: 1px solid var(--accent); }
-.roadmap { padding-inline-start: 1.4rem; color: var(--secondary); }
-.roadmap li + li { margin-top: .6rem; }
 @media (max-width: 66rem) {
   .header-inner { flex-wrap: wrap; }
   nav { order: 3; width: 100%; flex-wrap: wrap; }
