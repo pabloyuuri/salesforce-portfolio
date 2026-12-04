@@ -51,7 +51,7 @@
   "projectsTitle": "Personal projects",
   "projectStatus": "Developed",
   "nexusSubtitle": "Unified Salesforce Ecosystem",
-  "projectCopy": "A multi-cloud architecture for a fictional electronics retailer. A digital storefront connects sales, customer support and partner workflows in one Salesforce org.",
+  "projectCopy": "A Salesforce project for a fictional electronics retailer. It connects orders and support in one Salesforce org and includes a demo of the sales and partner workflows.",
   "details": "Explore NexusCloud",
   "contactTitle": "Contact",
   "contactCopy": "Connect on LinkedIn or see my work on GitHub.",
