@@ -1,5 +1,25 @@
 import { projectLinks } from "./config.js";
 
+export function initProjectAccess() {
+  const link = document.querySelector("[data-project-access]");
+  if (!link) return;
+
+  const label = link.querySelector('[data-i18n="openProject"]');
+  const openingLabel = link.querySelector('[data-i18n="openingProject"]');
+
+  function setOpening(opening) {
+    link.toggleAttribute("data-opening", opening);
+    label.hidden = opening;
+    openingLabel.hidden = !opening;
+  }
+
+  link.addEventListener("click", (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    setOpening(true);
+  });
+  window.addEventListener("pageshow", () => setOpening(false));
+}
+
 export function updateProjectLinks(language) {
   const page = document.querySelector("[data-page]")?.dataset.page;
   const links = projectLinks[page];

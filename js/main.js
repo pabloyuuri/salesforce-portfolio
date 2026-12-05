@@ -1,7 +1,7 @@
 import { initNavigation } from "./navigation.js";
 import { initTheme } from "./theme.js";
 import { initTranslations } from "./translations.js";
-import { updateProjectLinks } from "./projects.js";
+import { initProjectAccess, updateProjectLinks } from "./projects.js";
 
 const updateThemeLabel = initTheme();
 const updateMenuLabel = initNavigation(() => document.documentElement.lang);
@@ -13,3 +13,4 @@ function applyLanguage(language) {
 
 applyLanguage(document.documentElement.lang);
 initTranslations(applyLanguage);
+initProjectAccess();

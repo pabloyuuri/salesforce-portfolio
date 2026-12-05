@@ -14,6 +14,7 @@
   "subtitle": "Unified Salesforce Ecosystem",
   "intro": "An ecosystem built on Salesforce for a fictional electronics retailer.",
   "openProject": "Open live project",
+  "openingProject": "Opening project…",
   "overview": "Overview",
   "scenario": "NexusCloud brings together four public portals in one Salesforce org. Nexus Store feeds test orders into sales and cases into customer support. Nexus Partners and Nexus Sales showcase the partner and sales workflows.",
   "objectives": "Project objectives",
